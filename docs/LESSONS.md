@@ -32,6 +32,14 @@
 
 **OpenCV may not read EXR.** Ours didn't, so Blender converts frames to NumPy files.
 
+## Sound
+
+**Measure before you mix.** One ceramic "cling" had 98% of its energy between 2.5 and 6 kHz, where ears are most sensitive. It never made the cut. The finished mix has under 1% there.
+
+**A constant chord hides small sounds.** In the first mix the paper and cup touches were almost inaudible. Letting the chord start near silence and swell later fixed it.
+
+**Birds hide in wind recordings.** Removing the bird track wasn't enough, because the grass recording had chirps too. Looking for narrow tones above the hiss found them.
+
 ## Google Colab
 
 A free T4 can use its ray-tracing cores, but Colab's machine lacks the OptiX library. What worked for us (driver 580.82.07): download NVIDIA's `.run` installer for the *same* driver version, unpack it with `-x`, copy `libnvoptix.so.*`, `libnvidia-rtcore.so.*` and `libnvidia-gpucomp.so.*` into `/usr/lib/x86_64-linux-gnu`, copy `nvoptix.bin` into `/usr/share/nvidia`, link `libnvoptix.so.1` and run `ldconfig`. Blender then listed the T4 as an OptiX device.

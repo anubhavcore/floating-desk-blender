@@ -66,3 +66,19 @@ Frames are saved as raw light values plus depth. Then, in seconds per frame and 
 ## 7. The comparison video
 
 The top half replays the shot while sweeps reveal wireframe, clay, plain colours and the final. All layers use the same camera, so they line up exactly. The bottom half is the grey mesh preview of the same shot, in sync. It's the preview, not the result of a worse prompt.
+
+## 8. Sound
+
+The rule was "nothing that hurts ears, and nothing without a reason". Each sound sits on the frame where something happens, taken from the same timing the animation uses.
+
+| Moment | Sound |
+|---|---|
+| Whole video | Wind in dry grass and one warm chord |
+| Camera starts | A soft breath of air |
+| Desk kicks | One low, rounded wooden thump |
+| Objects jump | Paper, pencils, a pot, leaves, a cup, each on its own frame |
+| Wireframe stage | Everything goes muffled, as if inside the computer |
+| Clay, plain colours | The sound opens a little at each stage |
+| Final sweeps in | Full sound returns and the chord comes back to its home note |
+
+Claude can't hear, so the recordings were chosen by measurement: how much energy sits in the harsh 2.5–6 kHz range, how sudden the start is, how far each touch rises above the background. A person made the final call. The first version had birds and bubbles; both were cut after listening.

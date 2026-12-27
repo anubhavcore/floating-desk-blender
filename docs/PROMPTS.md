@@ -32,6 +32,14 @@ Claude then started the slow final render without asking first. That was a mista
 
 That version was approved and became the final one.
 
+## 4. The sound
+
+> Can you give it sound effects for this video? Do not give it some normal or random sound effect that hurts ears. Give it some on-purpose sound. You can download some sound effects. It should give a vibe and smoothness. It should be super perfect. Do not add some harsh sound effect.
+
+> remove the water buble and bird cheering sound,
+
+> love it
+
 ## What made these work
 
 - **A reference picture** did more than any description could.
