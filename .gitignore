@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+renders/
+assets/cache/
+assets/sky_*.png
+assets/camera_track.json
+*.blend
+*.blend1
+prompts/reference.jpg
+.env
